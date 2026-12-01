@@ -1,0 +1,579 @@
+{
+  "H1_price_vs_performance": {
+    "top4_n": 206,
+    "top4_median_usd": 6961.94,
+    "top4_mean_usd": 6930.68,
+    "non_top4_n": 343,
+    "non_top4_median_usd": 7218.89,
+    "non_top4_mean_usd": 7247.1,
+    "mann_whitney_u": 33569.5,
+    "mann_whitney_p": 0.32835,
+    "significant_alpha_005": false,
+    "kruskal_wallis_h": 1.157,
+    "kruskal_wallis_p": 0.88505,
+    "spearman_rho_price_vs_rank": 0.0292,
+    "spearman_p_rank": 0.49495,
+    "spearman_rho_price_vs_norm_rank": 0.0193,
+    "spearman_p_norm_rank": 0.65135,
+    "quartile_breakdown": [
+      {
+        "price_quartile": "Q1 (Económico)",
+        "n": 138,
+        "min_usd": 23.61,
+        "median_usd": 3491.075,
+        "max_usd": 4993.08,
+        "top4_rate_pct": 38.41,
+        "win_rate_pct": 7.25
+      },
+      {
+        "price_quartile": "Q2 (Medio-Bajo)",
+        "n": 137,
+        "min_usd": 4993.9,
+        "median_usd": 6246.37,
+        "max_usd": 7172.69,
+        "top4_rate_pct": 40.15,
+        "win_rate_pct": 13.87
+      },
+      {
+        "price_quartile": "Q3 (Medio-Alto)",
+        "n": 137,
+        "min_usd": 7185.7,
+        "median_usd": 8516.49,
+        "max_usd": 9341.73,
+        "top4_rate_pct": 35.77,
+        "win_rate_pct": 10.95
+      },
+      {
+        "price_quartile": "Q4 (Premium)",
+        "n": 137,
+        "min_usd": 9356.84,
+        "median_usd": 10272.1,
+        "max_usd": 19292.52,
+        "top4_rate_pct": 35.77,
+        "win_rate_pct": 6.57
+      }
+    ]
+  },
+  "H2_value_concentration_pareto": {
+    "unique_cards_played": 3607,
+    "total_sample_market_value_usd": 3913474.65,
+    "gini_coefficient": 0.984,
+    "top_5pct_cards_value_share_pct": 97.37,
+    "top_10pct_cards_value_share_pct": 98.92,
+    "top_20pct_cards_value_share_pct": 99.64,
+    "avg_deck_top10_cards_share_pct": 77.33,
+    "reserved_list_unique_cards": 66,
+    "reserved_list_pct_of_unique_cards": 1.83,
+    "reserved_list_share_of_total_value_pct": 73.94,
+    "rl_median_card_price_usd": 160.77,
+    "non_rl_median_card_price_usd": 1.12,
+    "mann_whitney_rl_vs_non_rl_u": 223451.0,
+    "mann_whitney_rl_vs_non_rl_p": 2.377e-37,
+    "top15_economic_impact_cards": [
+      {
+        "card_name": "Mox Diamond",
+        "decks_included": 453,
+        "inclusion_rate_pct": 82.51,
+        "price_usd": 1135.71,
+        "reserved": true,
+        "primary_type": "Artifact",
+        "total_market_value_in_sample": 514476.63
+      },
+      {
+        "card_name": "Gaea's Cradle",
+        "decks_included": 180,
+        "inclusion_rate_pct": 32.79,
+        "price_usd": 1670.37,
+        "reserved": true,
+        "primary_type": "Land",
+        "total_market_value_in_sample": 300666.6
+      },
+      {
+        "card_name": "Lion's Eye Diamond",
+        "decks_included": 274,
+        "inclusion_rate_pct": 49.91,
+        "price_usd": 807.92,
+        "reserved": true,
+        "primary_type": "Artifact",
+        "total_market_value_in_sample": 221370.08
+      },
+      {
+        "card_name": "Volcanic Island",
+        "decks_included": 217,
+        "inclusion_rate_pct": 39.53,
+        "price_usd": 985.49,
+        "reserved": true,
+        "primary_type": "Land",
+        "total_market_value_in_sample": 213851.33
+      },
+      {
+        "card_name": "Underground Sea",
+        "decks_included": 190,
+        "inclusion_rate_pct": 34.61,
+        "price_usd": 1099.49,
+        "reserved": true,
+        "primary_type": "Land",
+        "total_market_value_in_sample": 208903.1
+      },
+      {
+        "card_name": "Timetwister",
+        "decks_included": 27,
+        "inclusion_rate_pct": 4.92,
+        "price_usd": 6400.0,
+        "reserved": true,
+        "primary_type": "Sorcery",
+        "total_market_value_in_sample": 172800.0
+      },
+      {
+        "card_name": "Mishra's Workshop",
+        "decks_included": 36,
+        "inclusion_rate_pct": 6.56,
+        "price_usd": 3925.0,
+        "reserved": true,
+        "primary_type": "Land",
+        "total_market_value_in_sample": 141300.0
+      },
+      {
+        "card_name": "Candelabra of Tawnos",
+        "decks_included": 50,
+        "inclusion_rate_pct": 9.11,
+        "price_usd": 2749.99,
+        "reserved": true,
+        "primary_type": "Artifact",
+        "total_market_value_in_sample": 137499.5
+      },
+      {
+        "card_name": "City of Traitors",
+        "decks_included": 234,
+        "inclusion_rate_pct": 42.62,
+        "price_usd": 551.45,
+        "reserved": true,
+        "primary_type": "Land",
+        "total_market_value_in_sample": 129039.3
+      },
+      {
+        "card_name": "Tundra",
+        "decks_included": 174,
+        "inclusion_rate_pct": 31.69,
+        "price_usd": 711.06,
+        "reserved": true,
+        "primary_type": "Land",
+        "total_market_value_in_sample": 123724.44
+      },
+      {
+        "card_name": "Tropical Island",
+        "decks_included": 174,
+        "inclusion_rate_pct": 31.69,
+        "price_usd": 608.8,
+        "reserved": true,
+        "primary_type": "Land",
+        "total_market_value_in_sample": 105931.2
+      },
+      {
+        "card_name": "Badlands",
+        "decks_included": 164,
+        "inclusion_rate_pct": 29.87,
+        "price_usd": 592.09,
+        "reserved": true,
+        "primary_type": "Land",
+        "total_market_value_in_sample": 97102.76
+      },
+      {
+        "card_name": "Scrubland",
+        "decks_included": 179,
+        "inclusion_rate_pct": 32.6,
+        "price_usd": 453.05,
+        "reserved": true,
+        "primary_type": "Land",
+        "total_market_value_in_sample": 81095.95
+      },
+      {
+        "card_name": "Chrome Mox",
+        "decks_included": 486,
+        "inclusion_rate_pct": 88.52,
+        "price_usd": 164.14,
+        "reserved": false,
+        "primary_type": "Artifact",
+        "total_market_value_in_sample": 79772.04
+      },
+      {
+        "card_name": "Grim Monolith",
+        "decks_included": 159,
+        "inclusion_rate_pct": 28.96,
+        "price_usd": 477.46,
+        "reserved": true,
+        "primary_type": "Artifact",
+        "total_market_value_in_sample": 75916.14
+      }
+    ],
+    "top10_reprint_candidates": [
+      {
+        "card_name": "Chrome Mox",
+        "decks_included": 486,
+        "inclusion_rate_pct": 88.52,
+        "price_usd": 164.14,
+        "primary_type": "Artifact",
+        "total_market_value_in_sample": 79772.04
+      },
+      {
+        "card_name": "Mox Opal",
+        "decks_included": 315,
+        "inclusion_rate_pct": 57.38,
+        "price_usd": 207.09,
+        "primary_type": "Artifact",
+        "total_market_value_in_sample": 65233.35
+      },
+      {
+        "card_name": "Ancient Tomb",
+        "decks_included": 472,
+        "inclusion_rate_pct": 85.97,
+        "price_usd": 126.59,
+        "primary_type": "Land",
+        "total_market_value_in_sample": 59750.48
+      },
+      {
+        "card_name": "Mana Vault",
+        "decks_included": 450,
+        "inclusion_rate_pct": 81.97,
+        "price_usd": 109.28,
+        "primary_type": "Artifact",
+        "total_market_value_in_sample": 49176.0
+      },
+      {
+        "card_name": "Imperial Seal",
+        "decks_included": 220,
+        "inclusion_rate_pct": 40.07,
+        "price_usd": 153.28,
+        "primary_type": "Sorcery",
+        "total_market_value_in_sample": 33721.6
+      },
+      {
+        "card_name": "Gemstone Caverns",
+        "decks_included": 509,
+        "inclusion_rate_pct": 92.71,
+        "price_usd": 60.83,
+        "primary_type": "Land",
+        "total_market_value_in_sample": 30962.47
+      },
+      {
+        "card_name": "Mox Amber",
+        "decks_included": 348,
+        "inclusion_rate_pct": 63.39,
+        "price_usd": 82.15,
+        "primary_type": "Artifact",
+        "total_market_value_in_sample": 28588.2
+      },
+      {
+        "card_name": "Rhystic Study",
+        "decks_included": 345,
+        "inclusion_rate_pct": 62.84,
+        "price_usd": 67.82,
+        "primary_type": "Enchantment",
+        "total_market_value_in_sample": 23397.9
+      },
+      {
+        "card_name": "Deflecting Swat",
+        "decks_included": 285,
+        "inclusion_rate_pct": 51.91,
+        "price_usd": 76.41,
+        "primary_type": "Instant",
+        "total_market_value_in_sample": 21776.85
+      },
+      {
+        "card_name": "Fierce Guardianship",
+        "decks_included": 338,
+        "inclusion_rate_pct": 61.57,
+        "price_usd": 64.08,
+        "primary_type": "Instant",
+        "total_market_value_in_sample": 21659.04
+      }
+    ]
+  },
+  "H3_color_identity_and_cost": {
+    "kruskal_price_h": 128.685,
+    "kruskal_price_p": 1.139e-28,
+    "kruskal_lands_h": 234.761,
+    "kruskal_lands_p": 1.052e-51,
+    "kruskal_cmc_h": 147.151,
+    "kruskal_cmc_p": 1.113e-32,
+    "chi2_color_vs_top4": 0.384,
+    "chi2_p": 0.82544,
+    "by_color_group": [
+      {
+        "color_group": "1-2 Colores",
+        "n": 208,
+        "median_price_usd": 5098.36,
+        "mean_price_usd": 5785.21,
+        "median_lands_usd": 1801.8,
+        "mean_lands_usd": 2426.58,
+        "mean_rl_pct": 61.73,
+        "mean_cmc": 2.363,
+        "top4_rate_pct": 37.02,
+        "win_rate_pct": 7.69
+      },
+      {
+        "color_group": "3 Colores",
+        "n": 194,
+        "median_price_usd": 7099.32,
+        "mean_price_usd": 7013.02,
+        "median_lands_usd": 3393.1,
+        "mean_lands_usd": 3084.42,
+        "mean_rl_pct": 65.84,
+        "mean_cmc": 2.15,
+        "top4_rate_pct": 39.18,
+        "win_rate_pct": 9.79
+      },
+      {
+        "color_group": "4-5 Colores",
+        "n": 147,
+        "median_price_usd": 9332.78,
+        "mean_price_usd": 9181.13,
+        "median_lands_usd": 5353.15,
+        "mean_lands_usd": 5441.27,
+        "mean_rl_pct": 73.56,
+        "mean_cmc": 1.99,
+        "top4_rate_pct": 36.05,
+        "win_rate_pct": 12.24
+      }
+    ]
+  },
+  "H4_meta_and_longitudinal": {
+    "unique_commanders": 156,
+    "hhi_index": 308.9,
+    "top5_commanders_meta_share_pct": 32.24,
+    "top10_commanders_meta_share_pct": 44.44,
+    "top12_commanders": [
+      {
+        "commander": "Kraum, Ludevic's Opus + Tymna the Weaver",
+        "entries": 57,
+        "meta_share_pct": 10.38,
+        "top4_count": 25,
+        "wins": 6,
+        "top4_rate_pct": 43.86,
+        "wilson_ci_low": 31.77,
+        "wilson_ci_high": 56.72,
+        "median_price_usd": 9305.84,
+        "avg_cmc": 1.89,
+        "color_identity": "WUBR"
+      },
+      {
+        "commander": "Kinnan, Bonder Prodigy",
+        "entries": 44,
+        "meta_share_pct": 8.01,
+        "top4_count": 14,
+        "wins": 7,
+        "top4_rate_pct": 31.82,
+        "wilson_ci_low": 20.0,
+        "wilson_ci_high": 46.56,
+        "median_price_usd": 5056.07,
+        "avg_cmc": 2.464,
+        "color_identity": "UG"
+      },
+      {
+        "commander": "Rograkh, Son of Rohgahh + Thrasios, Triton Hero",
+        "entries": 31,
+        "meta_share_pct": 5.65,
+        "top4_count": 13,
+        "wins": 1,
+        "top4_rate_pct": 41.94,
+        "wilson_ci_low": 26.42,
+        "wilson_ci_high": 59.23,
+        "median_price_usd": 9654.19,
+        "avg_cmc": 1.977,
+        "color_identity": "URG"
+      },
+      {
+        "commander": "Rograkh, Son of Rohgahh + Silas Renn, Seeker Adept",
+        "entries": 24,
+        "meta_share_pct": 4.37,
+        "top4_count": 9,
+        "wins": 1,
+        "top4_rate_pct": 37.5,
+        "wilson_ci_low": 21.16,
+        "wilson_ci_high": 57.29,
+        "median_price_usd": 8222.76,
+        "avg_cmc": 1.83,
+        "color_identity": "UBR"
+      },
+      {
+        "commander": "Thrasios, Triton Hero + Tymna the Weaver",
+        "entries": 21,
+        "meta_share_pct": 3.83,
+        "top4_count": 7,
+        "wins": 2,
+        "top4_rate_pct": 33.33,
+        "wilson_ci_low": 17.19,
+        "wilson_ci_high": 54.63,
+        "median_price_usd": 9290.49,
+        "avg_cmc": 2.028,
+        "color_identity": "WUBG"
+      },
+      {
+        "commander": "Sisay, Weatherlight Captain",
+        "entries": 20,
+        "meta_share_pct": 3.64,
+        "top4_count": 6,
+        "wins": 2,
+        "top4_rate_pct": 30.0,
+        "wilson_ci_low": 14.55,
+        "wilson_ci_high": 51.9,
+        "median_price_usd": 10462.5,
+        "avg_cmc": 2.072,
+        "color_identity": "WUBRG"
+      },
+      {
+        "commander": "Dargo, the Shipwrecker + Tymna the Weaver",
+        "entries": 15,
+        "meta_share_pct": 2.73,
+        "top4_count": 6,
+        "wins": 3,
+        "top4_rate_pct": 40.0,
+        "wilson_ci_low": 19.82,
+        "wilson_ci_high": 64.25,
+        "median_price_usd": 6145.1,
+        "avg_cmc": 1.961,
+        "color_identity": "WBR"
+      },
+      {
+        "commander": "Dack Fayden, Helping Hand",
+        "entries": 11,
+        "meta_share_pct": 2.0,
+        "top4_count": 4,
+        "wins": 1,
+        "top4_rate_pct": 36.36,
+        "wilson_ci_low": 15.17,
+        "wilson_ci_high": 64.62,
+        "median_price_usd": 11817.17,
+        "avg_cmc": 2.11,
+        "color_identity": "W"
+      },
+      {
+        "commander": "Crystal, Inhuman Princess",
+        "entries": 11,
+        "meta_share_pct": 2.0,
+        "top4_count": 1,
+        "wins": 1,
+        "top4_rate_pct": 9.09,
+        "wilson_ci_low": 1.62,
+        "wilson_ci_high": 37.74,
+        "median_price_usd": 7395.28,
+        "avg_cmc": 1.799,
+        "color_identity": "WURG"
+      },
+      {
+        "commander": "Ral, Monsoon Mage // Ral, Leyline Prodigy",
+        "entries": 10,
+        "meta_share_pct": 1.82,
+        "top4_count": 5,
+        "wins": 0,
+        "top4_rate_pct": 50.0,
+        "wilson_ci_low": 23.66,
+        "wilson_ci_high": 76.34,
+        "median_price_usd": 10876.6,
+        "avg_cmc": 2.112,
+        "color_identity": "UR"
+      },
+      {
+        "commander": "Magda, Brazen Outlaw",
+        "entries": 9,
+        "meta_share_pct": 1.64,
+        "top4_count": 3,
+        "wins": 1,
+        "top4_rate_pct": 33.33,
+        "wilson_ci_low": 12.06,
+        "wilson_ci_high": 64.58,
+        "median_price_usd": 1955.65,
+        "avg_cmc": 2.286,
+        "color_identity": "R"
+      },
+      {
+        "commander": "Tivit, Seller of Secrets",
+        "entries": 9,
+        "meta_share_pct": 1.64,
+        "top4_count": 4,
+        "wins": 2,
+        "top4_rate_pct": 44.44,
+        "wilson_ci_low": 18.88,
+        "wilson_ci_high": 73.34,
+        "median_price_usd": 6940.06,
+        "avg_cmc": 2.227,
+        "color_identity": "WUB"
+      }
+    ],
+    "monthly_longitudinal": [
+      {
+        "event_month": "2026-06",
+        "tournaments": 4,
+        "decks": 19,
+        "median_price_usd": 4864.4,
+        "mean_price_usd": 4558.52,
+        "avg_rl_pct": 39.59,
+        "avg_players": 22.32
+      },
+      {
+        "event_month": "2026-07",
+        "tournaments": 7,
+        "decks": 21,
+        "median_price_usd": 6145.1,
+        "mean_price_usd": 6034.54,
+        "avg_rl_pct": 52.57,
+        "avg_players": 15.62
+      },
+      {
+        "event_month": "2026-08",
+        "tournaments": 14,
+        "decks": 143,
+        "median_price_usd": 7898.95,
+        "mean_price_usd": 7519.98,
+        "avg_rl_pct": 70.07,
+        "avg_players": 30.81
+      },
+      {
+        "event_month": "2026-10",
+        "tournaments": 16,
+        "decks": 203,
+        "median_price_usd": 7562.75,
+        "mean_price_usd": 7650.66,
+        "avg_rl_pct": 72.12,
+        "avg_players": 87.67
+      },
+      {
+        "event_month": "2026-11",
+        "tournaments": 19,
+        "decks": 163,
+        "median_price_usd": 6771.23,
+        "mean_price_usd": 6574.82,
+        "avg_rl_pct": 60.79,
+        "avg_players": 52.04
+      }
+    ],
+    "kruskal_size_tier_price_h": 1.049,
+    "kruskal_size_tier_price_p": 0.59182,
+    "by_tournament_size": [
+      {
+        "tournament_size_tier": "Local (<32)",
+        "tournaments": 41,
+        "decks": 195,
+        "median_price_usd": 6893.51,
+        "mean_price_usd": 6968.32,
+        "avg_rl_pct": 63.66
+      },
+      {
+        "tournament_size_tier": "Mediano (32-63)",
+        "tournaments": 13,
+        "decks": 186,
+        "median_price_usd": 7447.0,
+        "mean_price_usd": 7397.6,
+        "avg_rl_pct": 71.03
+      },
+      {
+        "tournament_size_tier": "Mayor (64+)",
+        "tournaments": 6,
+        "decks": 168,
+        "median_price_usd": 7123.54,
+        "mean_price_usd": 7016.07,
+        "avg_rl_pct": 64.29
+      }
+    ]
+  }
+}

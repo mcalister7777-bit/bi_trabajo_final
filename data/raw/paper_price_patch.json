@@ -1,0 +1,577 @@
+{
+  "\"Name Sticker\" Goblin": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Aang, Swift Savior // Aang, Swift Savior": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Aang, at the Crossroads // Aang, at the Crossroads": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Active Volcano": {
+    "usd": 0.18,
+    "eur": 0.2,
+    "set": "chr"
+  },
+  "Aluren": {
+    "usd": 85.41,
+    "eur": 75.55,
+    "set": "tmp"
+  },
+  "Ashnod's Transmogrant": {
+    "usd": 0.26,
+    "eur": 0.15,
+    "set": "chr"
+  },
+  "Atog": {
+    "usd": 0.21,
+    "eur": 0.34,
+    "set": "5ed"
+  },
+  "Badlands": {
+    "usd": 592.09,
+    "eur": 346.69,
+    "set": "3ed"
+  },
+  "Baleful Force": {
+    "usd": 0.56,
+    "eur": 0.48,
+    "set": "c13"
+  },
+  "Bayou": {
+    "usd": 501.08,
+    "eur": 300.87,
+    "set": "3ed"
+  },
+  "Bazaar of Baghdad": {
+    "usd": 2400.0,
+    "eur": 1816.73,
+    "set": "arn"
+  },
+  "Birgi, God of Storytelling // Birgi, God of Storytelling": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Blackbloom Rogue // Blackbloom Rogue": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Brain Freeze": {
+    "usd": 2.21,
+    "eur": 3.59,
+    "set": "mb2"
+  },
+  "Cabal Ritual": {
+    "usd": 10.51,
+    "eur": 9.08,
+    "set": "mb2"
+  },
+  "Candelabra of Tawnos": {
+    "usd": 2749.99,
+    "eur": 1820.77,
+    "set": "atq"
+  },
+  "Chains of Mephistopheles": {
+    "usd": 1260.44,
+    "eur": 955.22,
+    "set": "leg"
+  },
+  "City of Traitors": {
+    "usd": 551.45,
+    "eur": 500.76,
+    "set": "exo"
+  },
+  "Contagion": {
+    "usd": 0.2,
+    "eur": 0.72,
+    "set": "mb2"
+  },
+  "Copy Artifact": {
+    "usd": 62.41,
+    "eur": 48.09,
+    "set": "3ed"
+  },
+  "Corpse Dance": {
+    "usd": 36.08,
+    "eur": 23.63,
+    "set": "tmp"
+  },
+  "Dance of the Dead": {
+    "usd": null,
+    "eur": null,
+    "set": "pf26"
+  },
+  "Demonic Consultation": {
+    "usd": 6.03,
+    "eur": 6.79,
+    "set": "mb2"
+  },
+  "Dwarven Ruins": {
+    "usd": 0.64,
+    "eur": 1.02,
+    "set": "6ed"
+  },
+  "Ebon Stronghold": {
+    "usd": 0.38,
+    "eur": 0.43,
+    "set": "5ed"
+  },
+  "Eureka": {
+    "usd": 469.1,
+    "eur": 401.89,
+    "set": "leg"
+  },
+  "Forest": {
+    "usd": 0.09,
+    "eur": 0.1,
+    "set": "dom"
+  },
+  "Fork": {
+    "usd": 32.67,
+    "eur": 14.35,
+    "set": "3ed"
+  },
+  "Glacial Chasm": {
+    "usd": 18.44,
+    "eur": 17.09,
+    "set": "ice"
+  },
+  "Growing Rites of Itlimoc // Growing Rites of Itlimoc": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Hammerheim": {
+    "usd": 14.95,
+    "eur": 17.91,
+    "set": "leg"
+  },
+  "Intuition": {
+    "usd": 358.41,
+    "eur": 250.43,
+    "set": "tmp"
+  },
+  "Island": {
+    "usd": 0.08,
+    "eur": 0.12,
+    "set": "war"
+  },
+  "Karn, Silver Golem": {
+    "usd": null,
+    "eur": null,
+    "set": "v10"
+  },
+  "Kobolds of Kher Keep": {
+    "usd": 0.69,
+    "eur": 1.32,
+    "set": "mb2"
+  },
+  "Lake of the Dead": {
+    "usd": 126.23,
+    "eur": 82.42,
+    "set": "all"
+  },
+  "Library of Leng": {
+    "usd": 2.81,
+    "eur": 2.19,
+    "set": "4ed"
+  },
+  "Lion's Eye Diamond": {
+    "usd": 807.92,
+    "eur": 477.4,
+    "set": "mir"
+  },
+  "Lodestone Bauble": {
+    "usd": 5.67,
+    "eur": 3.57,
+    "set": "all"
+  },
+  "Lotus Petal": {
+    "usd": 30.4,
+    "eur": 24.4,
+    "set": "mb2"
+  },
+  "Memnite": {
+    "usd": 1.38,
+    "eur": 2.08,
+    "set": "mb2"
+  },
+  "Memory Jar": {
+    "usd": 36.28,
+    "eur": 23.22,
+    "set": "ulg"
+  },
+  "Mishra's Workshop": {
+    "usd": 3925.0,
+    "eur": 3563.64,
+    "set": "atq"
+  },
+  "Mistmoon Griffin": {
+    "usd": 0.28,
+    "eur": 0.41,
+    "set": "wth"
+  },
+  "Moat": {
+    "usd": 935.94,
+    "eur": 803.03,
+    "set": "leg"
+  },
+  "Mountain": {
+    "usd": 0.09,
+    "eur": 0.13,
+    "set": "fra"
+  },
+  "Mox Diamond": {
+    "usd": 1135.71,
+    "eur": 843.07,
+    "set": "sth"
+  },
+  "Mutavault": {
+    "usd": 0.53,
+    "eur": 1.59,
+    "set": "trc"
+  },
+  "Necrologia": {
+    "usd": 0.37,
+    "eur": 0.75,
+    "set": "plst"
+  },
+  "Norman Osborn // Norman Osborn": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Null Rod": {
+    "usd": 107.25,
+    "eur": 78.28,
+    "set": "wth"
+  },
+  "Ojer Axonil, Deepest Might // Ojer Axonil, Deepest Might": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Orcish Lumberjack": {
+    "usd": 0.68,
+    "eur": 0.97,
+    "set": "ice"
+  },
+  "Palinchron": {
+    "usd": 39.68,
+    "eur": 29.62,
+    "set": "ulg"
+  },
+  "Phyrexian Devourer": {
+    "usd": 29.02,
+    "eur": 33.11,
+    "set": "all"
+  },
+  "Plains": {
+    "usd": 0.08,
+    "eur": 0.12,
+    "set": "cm2"
+  },
+  "Plateau": {
+    "usd": 404.63,
+    "eur": 287.62,
+    "set": "3ed"
+  },
+  "Power Artifact": {
+    "usd": 175.98,
+    "eur": 160.93,
+    "set": "atq"
+  },
+  "Putrid Imp": {
+    "usd": 1.56,
+    "eur": 1.19,
+    "set": "tor"
+  },
+  "Recall": {
+    "usd": 0.44,
+    "eur": 0.43,
+    "set": "chr"
+  },
+  "Rona, Herald of Invasion // Rona, Herald of Invasion": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Ruins of Trokair": {
+    "usd": 0.25,
+    "eur": 0.7,
+    "set": "6ed"
+  },
+  "Savannah": {
+    "usd": 408.23,
+    "eur": 275.86,
+    "set": "3ed"
+  },
+  "Scrubland": {
+    "usd": 453.05,
+    "eur": 289.32,
+    "set": "3ed"
+  },
+  "Searing Touch": {
+    "usd": 2.17,
+    "eur": 1.68,
+    "set": "tmp"
+  },
+  "Shield Sphere": {
+    "usd": 7.97,
+    "eur": 8.24,
+    "set": "all"
+  },
+  "Sphere of Resistance": {
+    "usd": null,
+    "eur": null,
+    "set": "sld"
+  },
+  "Strip Mine": {
+    "usd": 15.49,
+    "eur": 12.86,
+    "set": "4bb"
+  },
+  "Stump Stomp // Stump Stomp": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Su-Chi": {
+    "usd": 93.05,
+    "eur": 108.63,
+    "set": "atq"
+  },
+  "Survival of the Fittest": {
+    "usd": 447.41,
+    "eur": 310.2,
+    "set": "exo"
+  },
+  "Svyelunite Temple": {
+    "usd": 0.63,
+    "eur": 1.81,
+    "set": "sld"
+  },
+  "Swamp": {
+    "usd": 0.11,
+    "eur": 0.04,
+    "set": "m19"
+  },
+  "Sylvan Tutor": {
+    "usd": 47.94,
+    "eur": 35.17,
+    "set": "spg"
+  },
+  "Taiga": {
+    "usd": 446.33,
+    "eur": 512.07,
+    "set": "2ed"
+  },
+  "Tendrils of Agony": {
+    "usd": 0.26,
+    "eur": 0.33,
+    "set": "mb2"
+  },
+  "The Tabernacle at Pendrell Vale": {
+    "usd": 3619.5,
+    "eur": 2757.39,
+    "set": "leg"
+  },
+  "Thought Lash": {
+    "usd": 13.03,
+    "eur": 12.62,
+    "set": "all"
+  },
+  "Timetwister": {
+    "usd": 6400.0,
+    "eur": 4422.55,
+    "set": "2ed"
+  },
+  "Tinder Wall": {
+    "usd": 0.95,
+    "eur": 1.03,
+    "set": "ice"
+  },
+  "Transmute Artifact": {
+    "usd": 432.87,
+    "eur": 388.21,
+    "set": "atq"
+  },
+  "Tropical Island": {
+    "usd": 608.8,
+    "eur": 458.22,
+    "set": "3ed"
+  },
+  "Tundra": {
+    "usd": 711.06,
+    "eur": 464.52,
+    "set": "3ed"
+  },
+  "Underground Sea": {
+    "usd": 1099.49,
+    "eur": 772.89,
+    "set": "3ed"
+  },
+  "Urborg": {
+    "usd": 17.99,
+    "eur": 16.98,
+    "set": "leg"
+  },
+  "Urza's Bauble": {
+    "usd": 3.38,
+    "eur": 5.15,
+    "set": "mb2"
+  },
+  "Valki, God of Lies // Valki, God of Lies": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Vizier of Many Faces": {
+    "usd": 0.28,
+    "eur": 0.17,
+    "set": "akh"
+  },
+  "Volcanic Island": {
+    "usd": 985.49,
+    "eur": 697.5,
+    "set": "3ed"
+  },
+  "Wheel of Fortune": {
+    "usd": 1.74,
+    "eur": 2.11,
+    "set": "soc"
+  },
+  "Winds of Change": {
+    "usd": 3.24,
+    "eur": 3.16,
+    "set": "mb2"
+  },
+  "Xiahou Dun, the One-Eyed": {
+    "usd": null,
+    "eur": null,
+    "set": "j12"
+  },
+  "Yawgmoth's Will": {
+    "usd": 241.84,
+    "eur": 150.52,
+    "set": "usg"
+  },
+  "Bruce Banner // Bruce Banner": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Capsize": {
+    "usd": 0.88,
+    "eur": 0.63,
+    "set": "tmp"
+  },
+  "Dream Halls": {
+    "usd": 32.7,
+    "eur": 23.04,
+    "set": "sth"
+  },
+  "Flesh-Eater Imp": {
+    "usd": 0.22,
+    "eur": 0.19,
+    "set": "plst"
+  },
+  "Glasses of Urza": {
+    "usd": 0.5,
+    "eur": 1.13,
+    "set": "5ed"
+  },
+  "Goblin Chirurgeon": {
+    "usd": 0.82,
+    "eur": 2.25,
+    "set": "fem"
+  },
+  "Goblin Lackey": {
+    "usd": 8.9,
+    "eur": 15.13,
+    "set": "mb2"
+  },
+  "Infuse": {
+    "usd": 0.17,
+    "eur": 0.31,
+    "set": "ice"
+  },
+  "Instill Energy": {
+    "usd": 1.77,
+    "eur": 1.09,
+    "set": "4ed"
+  },
+  "Jade Monolith": {
+    "usd": 0.43,
+    "eur": 0.46,
+    "set": "6ed"
+  },
+  "Living Plane": {
+    "usd": 207.36,
+    "eur": 179.39,
+    "set": "leg"
+  },
+  "Plague Myr": {
+    "usd": 2.33,
+    "eur": 1.32,
+    "set": "mbs"
+  },
+  "Reconstruction": {
+    "usd": 0.22,
+    "eur": 0.21,
+    "set": "3ed"
+  },
+  "Shadow Rift": {
+    "usd": 1.04,
+    "eur": 1.65,
+    "set": "plst"
+  },
+  "Sheoldred // Sheoldred": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Smoke": {
+    "usd": 8.29,
+    "eur": 4.79,
+    "set": "3ed"
+  },
+  "Spellshock": {
+    "usd": 1.26,
+    "eur": 1.62,
+    "set": "plst"
+  },
+  "Stronghold Assassin": {
+    "usd": 1.06,
+    "eur": 1.06,
+    "set": "c13"
+  },
+  "Sygg, Wanderwine Wisdom // Sygg, Wanderwine Wisdom": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Twitch": {
+    "usd": 0.16,
+    "eur": 0.17,
+    "set": "wwk"
+  },
+  "Volrath's Shapeshifter": {
+    "usd": 13.27,
+    "eur": 14.93,
+    "set": "sth"
+  },
+  "Volrath's Stronghold": {
+    "usd": 145.56,
+    "eur": 74.8,
+    "set": "sth"
+  }
+}

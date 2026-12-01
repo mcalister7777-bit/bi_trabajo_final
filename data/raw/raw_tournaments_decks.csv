@@ -1,0 +1,550 @@
+﻿event_id,event_name,event_location,event_date_raw,num_players,event_stars,deck_id,rank_raw,commander_raw,player_name
+93295,The 16th God of Commander Tournament,"TC (Tokyo, Japan)",28/10/26,174,6,908886,1,,Watanabe Taiga
+93295,The 16th God of Commander Tournament,"TC (Tokyo, Japan)",28/10/26,174,6,908887,2,,Sui Hiromichi
+93295,The 16th God of Commander Tournament,"TC (Tokyo, Japan)",28/10/26,174,6,908889,3-4,,Tanaka Teruaki
+93295,The 16th God of Commander Tournament,"TC (Tokyo, Japan)",28/10/26,174,6,908888,3-4,,Fukumoto Kazuki
+93295,The 16th God of Commander Tournament,"TC (Tokyo, Japan)",28/10/26,174,6,908890,5-8,,Ito Azusa
+93295,The 16th God of Commander Tournament,"TC (Tokyo, Japan)",28/10/26,174,6,908892,5-8,,Okada Naoya
+93295,The 16th God of Commander Tournament,"TC (Tokyo, Japan)",28/10/26,174,6,908891,5-8,,Sato Takatoshi
+93295,The 16th God of Commander Tournament,"TC (Tokyo, Japan)",28/10/26,174,6,908893,5-8,,Takemura Yoshiyuki
+93295,The 16th God of Commander Tournament,"TC (Tokyo, Japan)",28/10/26,174,6,908896,9-16,,Suzawa Atsuki
+93295,The 16th God of Commander Tournament,"TC (Tokyo, Japan)",28/10/26,174,6,908897,9-16,,Sakurai Yuta
+93295,The 16th God of Commander Tournament,"TC (Tokyo, Japan)",28/10/26,174,6,908894,9-16,,Sawada Masato
+93295,The 16th God of Commander Tournament,"TC (Tokyo, Japan)",28/10/26,174,6,908895,9-16,,Takashima Kosuke
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915514,1,,Jesse Musick (ttt)
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915515,2,,Christopher Sidabras
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915516,3-4,,Leif Clark
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915517,3-4,,Louie [bonfire]
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915520,5-8,,Kyle S
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915519,5-8,,Seth Hickox
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915518,5-8,,Michael Ristau
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915521,5-8,,Matthew Williams
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915527,9-16,,Carl Mcnew
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915529,9-16,,Kenneth Lane
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915528,9-16,,Christopher Helm
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915523,9-16,,Justice Salmons
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915526,9-16,,Connor Mihelich
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915525,9-16,,Sightless [bonfire]
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915524,9-16,,Justyn Perry
+94264,Bonfire Presents The Feast,"Counterspell Games (Jacksonville, FL)",21/11/26,71,5,915522,9-16,,Ban Rhystic Study 311
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911265,1,,Janos Nado // Criticaledh
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911266,2,,Smalls [monolith]
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911268,3-4,,Milo Lawson
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911267,3-4,,Bannie Blue Op Draw Engine ?? (darryl Cook)
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911272,5-8,,Douglas Young
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911270,5-8,,Adam {f6}
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911271,5-8,,Ben Wong
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911269,5-8,,Steven Mcgill [uncs]
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911279,9-16,,Garrett Strickler
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911275,9-16,,Nobody
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911278,9-16,,Jacob Graham [lux]
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911280,9-16,,Leviathan Brand [prowess]
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911274,9-16,,Seth Meyer [lux]
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911273,9-16,,Dakota Cline [c4]
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911277,9-16,,Nathan S [salt]
+93644,Riftgate Redemption - Salt City Gaming Events,"Riftgate (Provo, UT)",08/11/26,86,5,911276,9-16,,Nathan Raphael Cottrell [salt]
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918598,1,,Pablo Ezequiel Figoni
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918599,2,,Pedro Marun
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918601,3-4,,Bruno García Cupayolo
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918600,3-4,,Jonathan Leonoff
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918605,5-8,,Fernando Pietragallo
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918603,5-8,,Alejandro Giess
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918604,5-8,,Joaquín Manuel Armisen
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918602,5-8,,Agustin Acosta
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918608,9-16,,Tomas Paradela
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918612,9-16,,Hernan
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918606,9-16,,Ariel The Squirrenator
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918610,9-16,,Santiago Cartagena
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918611,9-16,,Hildengarden Rocket
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918609,9-16,,Luz Joka
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918607,9-16,,Matías D'alessandro
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918613,17-32,,Maximiliano Rodríguez
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918615,17-32,,Nicolas Rossini
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918625,17-32,,Esteban Pomar
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918623,17-32,,Gabriel Flores
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918616,17-32,,Ezequiel Grinblat
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918618,17-32,,José Villaverde
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918621,17-32,,Warpath1988
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918617,17-32,,Juan Bagnasco
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918614,17-32,,Javier Di Toma Gómez
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918619,17-32,,Mariano
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918624,17-32,,Christian Pisani Testa
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918620,17-32,,Ariel Unamuno
+94676,Caballo MTG Sexta Edición: All Out (Bracket 3),"Salón Basaldúa (Buenos Aires, Argentina)",29/11/26,110,5,918622,17-32,,Juan Manuel Carletti
+94685,Oahu Commander Invitational Qualifier Ser4S3W8,"IWinGames (Waipahu, HI)",30/11/26,23,3,918681,1,,Leighton Villanueva
+94685,Oahu Commander Invitational Qualifier Ser4S3W8,"IWinGames (Waipahu, HI)",30/11/26,23,3,918682,2,,"Casey ""neomi"" Nakamura ¯\_(?)_/¯"
+94685,Oahu Commander Invitational Qualifier Ser4S3W8,"IWinGames (Waipahu, HI)",30/11/26,23,3,918683,3-4,,Brandon Erman
+94685,Oahu Commander Invitational Qualifier Ser4S3W8,"IWinGames (Waipahu, HI)",30/11/26,23,3,918684,3-4,,Robert Robert Rivera
+94685,Oahu Commander Invitational Qualifier Ser4S3W8,"IWinGames (Waipahu, HI)",30/11/26,23,3,918688,5-8,,Zillabones(justin)
+94685,Oahu Commander Invitational Qualifier Ser4S3W8,"IWinGames (Waipahu, HI)",30/11/26,23,3,918685,5-8,,Jordon Robbins (fraylese)
+94685,Oahu Commander Invitational Qualifier Ser4S3W8,"IWinGames (Waipahu, HI)",30/11/26,23,3,918687,5-8,,Shurs
+94685,Oahu Commander Invitational Qualifier Ser4S3W8,"IWinGames (Waipahu, HI)",30/11/26,23,3,918686,5-8,,Joe Saludo
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904886,1,,Duncan Gilchrist
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904887,2,,Sasquatch [bonfire]
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904888,3-4,,Jimmy Malkowski
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904889,3-4,,Keegan Scott // Minimav007
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904892,5-8,,Josh G [[team04]]
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904890,5-8,,Jwood
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904893,5-8,,Zach Shepherd [pinnacle]
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904891,5-8,,Connor Matthews
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904899,9-16,,Dexter Idzikowski
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904895,9-16,,Sky Pavlov
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904897,9-16,,Nick Boyle
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904898,9-16,,Jake Ballengee
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904900,9-16,,Caleb Mikolajczyk [pinnacle]
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904901,9-16,,Andy Beach
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904894,9-16,,James Harris
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904896,9-16,,Paul Menze
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904910,17-32,,Wayne Weers
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904907,17-32,,Hernán Ezequiel Pernas
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904905,17-32,,Tim Taranto (goldsabertooth)
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904902,17-32,,Brian S [socc]
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904906,17-32,,Andrew Blake
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904913,17-32,,Gavin Mitchell
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904914,17-32,,Bradley Tener
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904903,17-32,,Antonio Simmond
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904911,17-32,,Pigeonize (level 7)
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904917,17-32,,Jay Sataloff
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904915,17-32,,Cj Myers
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904904,17-32,,Kyle Schaff
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904909,17-32,,Dillon Gaines
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904912,17-32,,Jeremy Chesnut
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904908,17-32,,Michael Mcfadden
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904916,17-32,,Stephen Simmons
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904933,33-64,,Maxwell Spanklemaker
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904929,33-64,,Mercury
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904948,33-64,,Kevon Weber
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904932,33-64,,Tilly
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904940,33-64,,River
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904924,33-64,,Grayson Hunt
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904943,33-64,,Matthew Migus-smart [socc]
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904946,33-64,,Tyler Locke
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904949,33-64,,Tayton :3
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904936,33-64,,Arkothe
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904922,33-64,,Joseph Stacko [monolith]
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904925,33-64,,Kowalski
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904927,33-64,,Josh [socc]
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904918,33-64,,Juan Vargas
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904920,33-64,,Lucas D.
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904923,33-64,,Trent Heimler
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904944,33-64,,Jackson Bovey [socc]
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904941,33-64,,Damon King
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904937,33-64,,Louie [bonfire]
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904935,33-64,,Tj
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904919,33-64,,Sam Sternfield
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904945,33-64,,Garrett Bentley [socc]
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904930,33-64,,Brock Neeley
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904942,33-64,,Walker Zapata
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904926,33-64,,Austin Brewer
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904931,33-64,,Nathan Dusseljee
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904939,33-64,,May Wildgrube
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904928,33-64,,Thack the Lover Chumpley[chuds]
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904938,33-64,,Chris Humphrey
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904947,33-64,,Gabe Rinaldo
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904934,33-64,,Lucas Vandenabeele
+92803,MBG Commanderpalooza #3 - TimeTwister Event,"Moms Basement Games (Wyandotte, MI)",24/10/26,150,6,904921,33-64,,Joseph Dunn
+94211,"cEDH $2,500 Cash Tournament - TCG Takeover","M&M Video Games (Tampa, FL)",21/11/26,32,4,915131,1,,Austin Barkley
+94211,"cEDH $2,500 Cash Tournament - TCG Takeover","M&M Video Games (Tampa, FL)",21/11/26,32,4,915132,2,,Scott Miland
+94211,"cEDH $2,500 Cash Tournament - TCG Takeover","M&M Video Games (Tampa, FL)",21/11/26,32,4,915134,3-4,,Nicholas Gustafson
+94211,"cEDH $2,500 Cash Tournament - TCG Takeover","M&M Video Games (Tampa, FL)",21/11/26,32,4,915133,3-4,,Mitch Roth
+94211,"cEDH $2,500 Cash Tournament - TCG Takeover","M&M Video Games (Tampa, FL)",21/11/26,32,4,915135,5-8,,Justin Wendt
+94211,"cEDH $2,500 Cash Tournament - TCG Takeover","M&M Video Games (Tampa, FL)",21/11/26,32,4,915136,5-8,,Johans
+94211,"cEDH $2,500 Cash Tournament - TCG Takeover","M&M Video Games (Tampa, FL)",21/11/26,32,4,915137,5-8,,Dalton Devito
+94211,"cEDH $2,500 Cash Tournament - TCG Takeover","M&M Video Games (Tampa, FL)",21/11/26,32,4,915139,9-16,,Dax Dean
+94211,"cEDH $2,500 Cash Tournament - TCG Takeover","M&M Video Games (Tampa, FL)",21/11/26,32,4,915143,9-16,,Gavin
+94211,"cEDH $2,500 Cash Tournament - TCG Takeover","M&M Video Games (Tampa, FL)",21/11/26,32,4,915138,9-16,,Jackson Ford
+94211,"cEDH $2,500 Cash Tournament - TCG Takeover","M&M Video Games (Tampa, FL)",21/11/26,32,4,915142,9-16,,Andrew Prada
+94211,"cEDH $2,500 Cash Tournament - TCG Takeover","M&M Video Games (Tampa, FL)",21/11/26,32,4,915141,9-16,,Marleah Miller
+94211,"cEDH $2,500 Cash Tournament - TCG Takeover","M&M Video Games (Tampa, FL)",21/11/26,32,4,915140,9-16,,Derek Hochadel
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918667,1,,Logan A (uncs)
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918668,3-4,,[pvfc] Brett Healy
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918669,3-4,,Porco
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918670,5-8,,[pvfc] Raid Boss (ryan)
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918671,5-8,,Rourke Moran [insomniac]
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918672,5-8,,Clorox Mox
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918680,9-16,,[pvfc] Mike J
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918679,9-16,,Robert R
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918676,9-16,,Gamble
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918673,9-16,,[pvfc] Daron Procopio
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918675,9-16,,Jake [uncs]
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918677,9-16,,Max C [uncs]
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918678,9-16,,Elias Rivadeneira-goodwin
+94684,CEDH at New City Brewery 4: A New Hope,"New City Brewery (Easthampton, MA)",29/11/26,59,4,918674,9-16,,Monstre [uncs]
+94228,1K,"The Battle Standard (East Windsor, CT)",21/11/26,26,3,915243,1,,Raid Boss (ryan)
+94228,1K,"The Battle Standard (East Windsor, CT)",21/11/26,26,3,915244,2,,Mike Joseph [valuebreach]
+94228,1K,"The Battle Standard (East Windsor, CT)",21/11/26,26,3,915245,3-4,,Underworld Underwriter {value Breach}
+94228,1K,"The Battle Standard (East Windsor, CT)",21/11/26,26,3,915246,3-4,,Qmqz
+94228,1K,"The Battle Standard (East Windsor, CT)",21/11/26,26,3,915250,5-8,,Brandon Robert [dgen]
+94228,1K,"The Battle Standard (East Windsor, CT)",21/11/26,26,3,915249,5-8,,Jz
+94228,1K,"The Battle Standard (East Windsor, CT)",21/11/26,26,3,915248,5-8,,Matthew Maciejewski
+94228,1K,"The Battle Standard (East Windsor, CT)",21/11/26,26,3,915247,5-8,,Kahlil Martinez [value Breach]
+94202,cEDH Tournament,"Four Horsemen Comics and Gaming (Morgantown, WV)",21/11/26,10,3,915069,1,,Tony Lopez
+94202,cEDH Tournament,"Four Horsemen Comics and Gaming (Morgantown, WV)",21/11/26,10,3,915070,2,,James Ray
+94202,cEDH Tournament,"Four Horsemen Comics and Gaming (Morgantown, WV)",21/11/26,10,3,915071,3,,Angelo Bombardiere [colluding]
+94212,Commander Party,Magic Barcelona (Barcelona),21/11/26,15,3,915144,1,,Ronny
+94212,Commander Party,Magic Barcelona (Barcelona),21/11/26,15,3,915145,2,,Max
+94212,Commander Party,Magic Barcelona (Barcelona),21/11/26,15,3,915147,3-4,,Emilio Villaseñor Liberto
+94212,Commander Party,Magic Barcelona (Barcelona),21/11/26,15,3,915146,3-4,,David García Centelles
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915072,1,,Marc De Vreede
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915073,2,,Quinten Verheij
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915075,3-4,,Jeroen S.
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915074,3-4,,Ban Dack Fayden - Sytse Roos (shihtzu)
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915077,5-8,,Justin Nicolo
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915079,5-8,,Marcel Van Dijk
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915076,5-8,,Vincent Manuhuwa
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915078,5-8,,Julien Vlaminck
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915085,9-16,,Justus Wolbert
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915082,9-16,,Noah Van Kempen [pact]
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915083,9-16,,Kian De Koning
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915084,9-16,,Sjoerd Bosman
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915086,9-16,,Jesse Johnson
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915081,9-16,,Luc Croughs [pact]
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915087,9-16,,Levi Blokdijk
+94203,Seat-One - Open - European cEDH Championship Qualifier,"Timber Kraij/Draw-Go Events (Houten, Netherlands)",21/11/26,36,4,915080,9-16,,Keowa Pretorius
+93540,Hellspawn Weekly cEDH,"Hellspawn Toys-n-collectibles (Bakersfield, CA)",08/11/26,11,3,910543,1,,Uncle Gibbons
+93540,Hellspawn Weekly cEDH,"Hellspawn Toys-n-collectibles (Bakersfield, CA)",08/11/26,11,3,910544,3,,Steven Chen
+94177,November cEDH,"The Gamer's Haven (Spokane, WA)",21/11/26,9,3,914914,1,,Smallz [lux]
+94177,November cEDH,"The Gamer's Haven (Spokane, WA)",21/11/26,9,3,914915,2,,Taylor Martinez
+94177,November cEDH,"The Gamer's Haven (Spokane, WA)",21/11/26,9,3,914916,3-4,,Ryley Ourada
+94177,November cEDH,"The Gamer's Haven (Spokane, WA)",21/11/26,9,3,914917,3-4,,Ryeson Charette-bluff [larp]
+94176,cEDH Aquelarre Noviembre,"Aquelarre (Andorra la Vella, Andorra)",21/11/26,8,3,914910,1,,Juanjo C.
+94176,cEDH Aquelarre Noviembre,"Aquelarre (Andorra la Vella, Andorra)",21/11/26,8,3,914911,2,,Christian
+94176,cEDH Aquelarre Noviembre,"Aquelarre (Andorra la Vella, Andorra)",21/11/26,8,3,914912,3-4,,Pablo Oshiro
+94176,cEDH Aquelarre Noviembre,"Aquelarre (Andorra la Vella, Andorra)",21/11/26,8,3,914913,5-8,,Oscar Del Rio
+93542,5k November Redemption Event,"Mulligan Games (Warminster, PA)",08/11/26,12,3,910549,1,,Kai Powell
+93542,5k November Redemption Event,"Mulligan Games (Warminster, PA)",08/11/26,12,3,910550,2,,Mack Daddy
+93542,5k November Redemption Event,"Mulligan Games (Warminster, PA)",08/11/26,12,3,910551,3-4,,Brian Mueller
+93542,5k November Redemption Event,"Mulligan Games (Warminster, PA)",08/11/26,12,3,910552,3-4,,Kyle Kyrexian??tn?
+93541,Tabletop Tavern | cEDH Locals,"Tabletop Tavern (Lexington, KY)",08/11/26,10,3,910545,1,,John Hurley
+93541,Tabletop Tavern | cEDH Locals,"Tabletop Tavern (Lexington, KY)",08/11/26,10,3,910546,2,,Spencer Krenke
+93541,Tabletop Tavern | cEDH Locals,"Tabletop Tavern (Lexington, KY)",08/11/26,10,3,910548,3-4,,Stephen Woolums
+93541,Tabletop Tavern | cEDH Locals,"Tabletop Tavern (Lexington, KY)",08/11/26,10,3,910547,3-4,,Kian Sadr
+93555,cEDH GODs,"La Mazmorra TCG (Santiago de Surco, Peru)",07/11/26,12,3,910625,1,,Antonio Huamani
+93555,cEDH GODs,"La Mazmorra TCG (Santiago de Surco, Peru)",07/11/26,12,3,910626,2,,Juan Manuel Aragon
+93539,cEDH Tournament,"Four Horsemen Comics and Gaming (Morgantown, WV",07/11/26,16,3,910536,1,,Christopher Brown [colluding]
+93539,cEDH Tournament,"Four Horsemen Comics and Gaming (Morgantown, WV",07/11/26,16,3,910537,2,,Ian Faerman [grim]
+93539,cEDH Tournament,"Four Horsemen Comics and Gaming (Morgantown, WV",07/11/26,16,3,910539,3-4,,Ellis Mick [445]
+93539,cEDH Tournament,"Four Horsemen Comics and Gaming (Morgantown, WV",07/11/26,16,3,910538,3-4,,Austin Straus
+93539,cEDH Tournament,"Four Horsemen Comics and Gaming (Morgantown, WV",07/11/26,16,3,910542,5-8,,Bond Ragsdale [grim]
+93539,cEDH Tournament,"Four Horsemen Comics and Gaming (Morgantown, WV",07/11/26,16,3,910541,5-8,,Drew Fiel [grim]
+93539,cEDH Tournament,"Four Horsemen Comics and Gaming (Morgantown, WV",07/11/26,16,3,910540,5-8,,Geometry
+93537,Art's Birthday Bash,Unknown,07/11/26,6,3,910526,1,,Atticus Chanse [larp]
+93537,Art's Birthday Bash,Unknown,07/11/26,6,3,910527,2,,Kayden A Castro [larp]
+93538,9. TQ1 cEDH 2026,"Cedh Orgacrew NRW (Bergisch Gladbach, Germany)",07/11/26,33,4,910528,1,,Jens Kaltenbach
+93538,9. TQ1 cEDH 2026,"Cedh Orgacrew NRW (Bergisch Gladbach, Germany)",07/11/26,33,4,910529,2,,Onur Coskun [obst] #freegrisib
+93538,9. TQ1 cEDH 2026,"Cedh Orgacrew NRW (Bergisch Gladbach, Germany)",07/11/26,33,4,910530,3-4,,Leon Seyb [snap]
+93538,9. TQ1 cEDH 2026,"Cedh Orgacrew NRW (Bergisch Gladbach, Germany)",07/11/26,33,4,910531,3-4,,Marlon Herzog
+93538,9. TQ1 cEDH 2026,"Cedh Orgacrew NRW (Bergisch Gladbach, Germany)",07/11/26,33,4,910534,5-8,,Merlin Kiesel
+93538,9. TQ1 cEDH 2026,"Cedh Orgacrew NRW (Bergisch Gladbach, Germany)",07/11/26,33,4,910533,5-8,,Jona
+93538,9. TQ1 cEDH 2026,"Cedh Orgacrew NRW (Bergisch Gladbach, Germany)",07/11/26,33,4,910532,5-8,,Justin S. [obst]
+93538,9. TQ1 cEDH 2026,"Cedh Orgacrew NRW (Bergisch Gladbach, Germany)",07/11/26,33,4,910535,5-8,,Zimmi [nmh]
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903480,1,,Thomas Dobert
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903481,2,,Michael Piercy
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903483,3-4,,Toastiestmango8
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903482,3-4,,Luna Boland [naus]
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903485,5-8,,"Austin, The King Of Garbage"
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903487,5-8,,Ghost
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903486,5-8,,Bjamin
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903484,5-8,,Hobbyist
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903492,9-16,,Scott Mitchell
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903495,9-16,,Cody (rightmerk)
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903494,9-16,,Jacob Kusiak
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903489,9-16,,Autumnmtg
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903491,9-16,,Mitchy
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903488,9-16,,Ben Brenner
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903490,9-16,,[naus] Fischboisquish
+92610,Fringe Fest: The Third - 518CEDH - Capital District CEDH,"Northern Wardens (Queensbury, NY)",18/10/26,51,4,903493,9-16,,Cole Haines
+92611,Guy on the Couch cEDH,"Mr. Nice Guy Games (Monroeville, PA)",18/10/26,17,3,903496,2,,Noah Luzader
+92611,Guy on the Couch cEDH,"Mr. Nice Guy Games (Monroeville, PA)",18/10/26,17,3,903497,3-4,,Spencer Miller [grim]
+92611,Guy on the Couch cEDH,"Mr. Nice Guy Games (Monroeville, PA)",18/10/26,17,3,903499,5-8,,Christopher Brown [colluding]
+92611,Guy on the Couch cEDH,"Mr. Nice Guy Games (Monroeville, PA)",18/10/26,17,3,903501,5-8,,Mitchell Short
+92611,Guy on the Couch cEDH,"Mr. Nice Guy Games (Monroeville, PA)",18/10/26,17,3,903498,5-8,,Sam Scagline
+92611,Guy on the Couch cEDH,"Mr. Nice Guy Games (Monroeville, PA)",18/10/26,17,3,903500,5-8,,James Merenda
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903502,1,,Janos Nado // Criticaledh
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903503,2,,Gavin Connor
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903505,3-4,,Josiah Gray
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903504,3-4,,Austen Louden ::bc::
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903506,5-8,,David Whitmore
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903509,5-8,,Isaac Pacheco
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903507,5-8,,Josh Zuckerman-erd // Criticaledh
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903508,5-8,,Cortes
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903512,9-16,,Nathan Cole
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903517,9-16,,Niko R [toodeep]
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903514,9-16,,Michael Green
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903516,9-16,,George De Marigny
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903511,9-16,,Stephen Oxford
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903513,9-16,,Matt Murray
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903510,9-16,,Hazen W [sqr]
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903515,9-16,,Tryagain766
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903528,17-32,,Joshq
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903530,17-32,,Abrham Montes
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903518,17-32,,Sterlaang
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903524,17-32,,Brandon Bjorklund
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903521,17-32,,Torrence Daniels Ii
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903522,17-32,,Adam Rodgers
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903523,17-32,,Craig Mack [toodeep]
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903526,17-32,,Taylor Key
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903527,17-32,,Chandler Santiago [crunchy-marg]
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903520,17-32,,Chess [crunchy-marg]
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903531,17-32,,Jax Perro // Criticaledh
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903532,17-32,,Hunter [crunchy-marg]
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903525,17-32,,Caden B
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903519,17-32,,David Debates
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903533,17-32,,Will Hanisch
+92612,Steel City Green Chile Slopper Tournament Series I,"Eagle Ridge Convention Center (Pueblo, CO)",18/10/26,93,5,903529,17-32,,Isaac Erickson [sqr]
+92608,Battle for a Box - Take it Home TCG,"Rivals Gaming (Mishawaka, IN)",18/10/26,12,3,903467,1,,Johnathan
+92608,Battle for a Box - Take it Home TCG,"Rivals Gaming (Mishawaka, IN)",18/10/26,12,3,903468,2,,Adam Vilanova-goldstein
+92608,Battle for a Box - Take it Home TCG,"Rivals Gaming (Mishawaka, IN)",18/10/26,12,3,903469,3-4,,Stephen
+92608,Battle for a Box - Take it Home TCG,"Rivals Gaming (Mishawaka, IN)",18/10/26,12,3,903470,3-4,,Tinman
+92609,Eye of The Tiger (Lion) Tournament- Win a Lion's Eye Diamond,"Geekery Games (Flagstaff, AZ)",18/10/26,52,4,903471,2,,Anthony Zingale
+92609,Eye of The Tiger (Lion) Tournament- Win a Lion's Eye Diamond,"Geekery Games (Flagstaff, AZ)",18/10/26,52,4,903473,3-4,,Thomas Mccoy
+92609,Eye of The Tiger (Lion) Tournament- Win a Lion's Eye Diamond,"Geekery Games (Flagstaff, AZ)",18/10/26,52,4,903472,3-4,,Tapang
+92609,Eye of The Tiger (Lion) Tournament- Win a Lion's Eye Diamond,"Geekery Games (Flagstaff, AZ)",18/10/26,52,4,903474,5-8,,Hayden
+92609,Eye of The Tiger (Lion) Tournament- Win a Lion's Eye Diamond,"Geekery Games (Flagstaff, AZ)",18/10/26,52,4,903475,5-8,,Dreadmer
+92609,Eye of The Tiger (Lion) Tournament- Win a Lion's Eye Diamond,"Geekery Games (Flagstaff, AZ)",18/10/26,52,4,903479,9-16,,Cameron Kay
+92609,Eye of The Tiger (Lion) Tournament- Win a Lion's Eye Diamond,"Geekery Games (Flagstaff, AZ)",18/10/26,52,4,903478,9-16,,Dylan Torrance
+92609,Eye of The Tiger (Lion) Tournament- Win a Lion's Eye Diamond,"Geekery Games (Flagstaff, AZ)",18/10/26,52,4,903476,9-16,,Jon
+92609,Eye of The Tiger (Lion) Tournament- Win a Lion's Eye Diamond,"Geekery Games (Flagstaff, AZ)",18/10/26,52,4,903477,9-16,,Steven Ashbaugh
+92569,"cEDH Rumble Episode III: 1.25K ""Blue Rumble""","Dice City Games (Silver Spring, MD)",18/10/26,16,3,903197,2,,Tyler Duncanson
+92569,"cEDH Rumble Episode III: 1.25K ""Blue Rumble""","Dice City Games (Silver Spring, MD)",18/10/26,16,3,903198,3,,Paul (pocket)
+92607,cEDH Open 5,"WildGames (Tønsberg, Norway)",18/10/26,15,3,903463,1,,Jon A Ludvigsen
+92607,cEDH Open 5,"WildGames (Tønsberg, Norway)",18/10/26,15,3,903464,2,,Kristian Roland
+92607,cEDH Open 5,"WildGames (Tønsberg, Norway)",18/10/26,15,3,903465,3-4,,Philip Ripman
+92607,cEDH Open 5,"WildGames (Tønsberg, Norway)",18/10/26,15,3,903466,3-4,,Truls
+91797,"Commander Invitational Qualifier - Land, Go Events","WZKD Games (Santa Fe, NM)",03/10/26,14,3,897244,1,,Craig Mack [toodeep]
+91797,"Commander Invitational Qualifier - Land, Go Events","WZKD Games (Santa Fe, NM)",03/10/26,14,3,897245,2,,Richard Stacey
+91797,"Commander Invitational Qualifier - Land, Go Events","WZKD Games (Santa Fe, NM)",03/10/26,14,3,897246,3-4,,Bryton [the Cedh Kitchen]
+91797,"Commander Invitational Qualifier - Land, Go Events","WZKD Games (Santa Fe, NM)",03/10/26,14,3,897247,3-4,,Leon Joseph
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897228,1,,Bsphere [cencal]
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897229,2,,Dylan Smith
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897231,3-4,,Patrick Matthews
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897230,3-4,,Zach Adler ??? Bite Sized Mtg
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897233,5-8,,Morgan Maynard
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897234,5-8,,Jacob Burrows - Lideko
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897235,5-8,,Kenny Winker (jesse) [uncs]
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897232,5-8,,Jose Chavarin [cl]
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897241,9-16,,Jason Gomez
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897237,9-16,,Bakersfield
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897238,9-16,,Monoblue Russ [cl]
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897236,9-16,,Dan Moss
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897243,9-16,,James Ayad [cl]
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897240,9-16,,David Gonzales
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897242,9-16,,Tustin Lipsett
+91796,Legionmania,"Collector Legion (Lawndale, CA)",03/10/26,50,4,897239,9-16,,Tomas [cencal]
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897200,1,,Melvin Baez
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897201,2,,Mitch Roth
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897202,3-4,,Miguel Cruz
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897203,3-4,,Brandon Austin
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897206,5-8,,Baker
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897204,5-8,,Raymond Wrixon
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897207,5-8,,Robert R Curran
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897205,5-8,,Hunter [wood]
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897209,9-16,,Dax Dean
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897210,9-16,,Joshua Perez
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897211,9-16,,Adam Lenhart
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897208,9-16,,Just Pay The 1
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897215,9-16,,Joshua Jardin
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897214,9-16,,Jeff Coates
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897212,9-16,,Bloom
+91793,Mox Diamond tournament,"Golden Fang Games (Port Richey, FL)",03/10/26,33,4,897213,9-16,,Theo Carire
+91794,cEDH Tournament,"Graffiti Games (Ozark, MO)",03/10/26,15,3,897216,1,,Devon Darlington
+91794,cEDH Tournament,"Graffiti Games (Ozark, MO)",03/10/26,15,3,897217,2,,Dominic Lee Peck
+91794,cEDH Tournament,"Graffiti Games (Ozark, MO)",03/10/26,15,3,897219,3-4,,Joshua Kelly
+91794,cEDH Tournament,"Graffiti Games (Ozark, MO)",03/10/26,15,3,897218,3-4,,Colin Montgomery
+91794,cEDH Tournament,"Graffiti Games (Ozark, MO)",03/10/26,15,3,897223,5-8,,Lain Jones
+91794,cEDH Tournament,"Graffiti Games (Ozark, MO)",03/10/26,15,3,897220,5-8,,Austin K Lindeman
+91794,cEDH Tournament,"Graffiti Games (Ozark, MO)",03/10/26,15,3,897221,5-8,,Zane Young
+91794,cEDH Tournament,"Graffiti Games (Ozark, MO)",03/10/26,15,3,897222,5-8,,Jacob Stomp
+91792,1k,"Guy on the Couch Cards & Gaming (Monroeville, PA)",03/10/26,8,3,897196,1,,Buggy
+91792,1k,"Guy on the Couch Cards & Gaming (Monroeville, PA)",03/10/26,8,3,897197,2,,Mark Van Reenen
+91792,1k,"Guy on the Couch Cards & Gaming (Monroeville, PA)",03/10/26,8,3,897198,3-4,,Jennifer Grove
+91792,1k,"Guy on the Couch Cards & Gaming (Monroeville, PA)",03/10/26,8,3,897199,3-4,,Anny C
+91790,Battle City Presents: Commander Crucible,"Battle City Gaming (Paris, TN)",03/10/26,10,3,897187,1,,Just_ice [sentinel]
+91790,Battle City Presents: Commander Crucible,"Battle City Gaming (Paris, TN)",03/10/26,10,3,897188,2,,Aaron Dion
+91795,Competitive Commander Tournament,"A&H Games (Monroe, USA)",03/10/26,13,3,897224,1,,Mike Sword
+91795,Competitive Commander Tournament,"A&H Games (Monroe, USA)",03/10/26,13,3,897225,2,,Ryder Adkins
+91795,Competitive Commander Tournament,"A&H Games (Monroe, USA)",03/10/26,13,3,897226,3-4,,Caden Hooter
+91795,Competitive Commander Tournament,"A&H Games (Monroe, USA)",03/10/26,13,3,897227,3-4,,Jackson Knott
+89955,1k,"Arcane Games (Battle Creek, MI)",22/08/26,20,3,882699,1,,Bradley Tener
+89955,1k,"Arcane Games (Battle Creek, MI)",22/08/26,20,3,882701,3-4,,Actually Alex Bertoncini
+89955,1k,"Arcane Games (Battle Creek, MI)",22/08/26,20,3,882700,3-4,,William Selby
+89955,1k,"Arcane Games (Battle Creek, MI)",22/08/26,20,3,882702,5-8,,Joshua Burns
+89955,1k,"Arcane Games (Battle Creek, MI)",22/08/26,20,3,882703,5-8,,Hunter
+89955,1k,"Arcane Games (Battle Creek, MI)",22/08/26,20,3,882705,5-8,,"Logan ""eddie"" Smart"
+89955,1k,"Arcane Games (Battle Creek, MI)",22/08/26,20,3,882704,5-8,,Mark Bates
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882683,1,,Brendon Smith
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882684,2,,Fblthp
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882685,3-4,,Josh Vanhorn
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882686,3-4,,Russell Bigham
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882687,5-8,,Logan Hilbert
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882689,5-8,,Walker Zapata
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882690,5-8,,Thathorseyourodeinon
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882688,5-8,,Ryan Everett / Sparky's Gaming??
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882695,9-16,,Festie
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882691,9-16,,Melissa Shabbir
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882698,9-16,,Tropical Charlie
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882693,9-16,,Super Pip
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882692,9-16,,Justin Ziegler
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882697,9-16,,Jake
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882696,9-16,,Wolfgang
+89954,CEDH | Tropical Island,"Sparky's Gaming (Ontario, OH)",22/08/26,35,4,882694,9-16,,Ben Ball
+89956,King Kong Fu CEDH Tournament,"The End Games (Charlottesville, VA)",22/08/26,20,3,882706,1,,Chrissy Kay
+89956,King Kong Fu CEDH Tournament,"The End Games (Charlottesville, VA)",22/08/26,20,3,882707,2,,Benjamin Cooley
+89956,King Kong Fu CEDH Tournament,"The End Games (Charlottesville, VA)",22/08/26,20,3,882709,3-4,,Theron Miller
+89956,King Kong Fu CEDH Tournament,"The End Games (Charlottesville, VA)",22/08/26,20,3,882708,3-4,,Patrick Shifflett
+89956,King Kong Fu CEDH Tournament,"The End Games (Charlottesville, VA)",22/08/26,20,3,882711,5-8,,David Christensen
+89956,King Kong Fu CEDH Tournament,"The End Games (Charlottesville, VA)",22/08/26,20,3,882713,5-8,,Lucas
+89956,King Kong Fu CEDH Tournament,"The End Games (Charlottesville, VA)",22/08/26,20,3,882712,5-8,,Garrett B [504]
+89956,King Kong Fu CEDH Tournament,"The End Games (Charlottesville, VA)",22/08/26,20,3,882710,5-8,,Dan Boucher
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882667,1,,Gavin Lewis
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882668,2,,Andrew Chastain
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882670,3-4,,George Jeffers
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882669,3-4,,Benjamin Tracy
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882673,5-8,,[jitm] Mitchell Sellers
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882672,5-8,,Patrick Reuben
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882674,5-8,,Eddy Guo
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882671,5-8,,Jonah
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882678,9-16,,Martiancenturion
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882680,9-16,,Mike Ryan
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882679,9-16,,[jitm] Artheezy
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882675,9-16,,Barry Hu
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882681,9-16,,Al Karabayev
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882682,9-16,,Jordan Lorenz
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882677,9-16,,Pecopterisprincess
+89953,"Summer's ending, transmuting into Fall","Forge and Fire Gaming (Maryland Heights, MO)",22/08/26,33,4,882676,9-16,,[tmv] Kai Starr
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882652,1,,Thopter Dan
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882653,2,,Trevor
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882654,3-4,,Norman Yuan
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882655,3-4,,Garrett Bentley [socc]
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882658,5-8,,In Response
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882659,5-8,,Matthew Bauza-wong
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882657,5-8,,Philip Jeong
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882656,5-8,,Jesse Speers
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882661,9-16,,Marc Soliman
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882664,9-16,,Endermorph
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882660,9-16,,Ptw
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882662,9-16,,Linkz
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882663,9-16,,Félix Boisvert
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882666,9-16,,Jean-christophe Boisvert
+89952,CEDH Canadian Champs,"F2FTour CommandFest (North York, Canada)",22/08/26,41,4,882665,9-16,,Adam Stauffer
+89917,DDM Monthly League #4,"Deck and Dice (Munich, Germany)",22/08/26,27,4,882346,1,,Julian Kremers
+89917,DDM Monthly League #4,"Deck and Dice (Munich, Germany)",22/08/26,27,4,882347,2,,Linus [intim]
+89917,DDM Monthly League #4,"Deck and Dice (Munich, Germany)",22/08/26,27,4,882349,3-4,,Claudio Ireland
+89917,DDM Monthly League #4,"Deck and Dice (Munich, Germany)",22/08/26,27,4,882348,3-4,,Florian Schatz
+89917,DDM Monthly League #4,"Deck and Dice (Munich, Germany)",22/08/26,27,4,882353,5-8,,Philipp philihq [?]
+89917,DDM Monthly League #4,"Deck and Dice (Munich, Germany)",22/08/26,27,4,882351,5-8,,Heiner Lapp
+89917,DDM Monthly League #4,"Deck and Dice (Munich, Germany)",22/08/26,27,4,882350,5-8,,Sergei Dudoladov
+89917,DDM Monthly League #4,"Deck and Dice (Munich, Germany)",22/08/26,27,4,882352,5-8,,Sergio Manzanares
+89163,Win a (Chrome) Mox cEDH Tournament,"Little Shop of Cards (White House, TN)",01/08/26,22,3,876671,1,,Christian Roberts [insomniac]
+89163,Win a (Chrome) Mox cEDH Tournament,"Little Shop of Cards (White House, TN)",01/08/26,22,3,876672,2,,Alex Love
+89163,Win a (Chrome) Mox cEDH Tournament,"Little Shop of Cards (White House, TN)",01/08/26,22,3,876674,3-4,,Geoffrey Banks
+89163,Win a (Chrome) Mox cEDH Tournament,"Little Shop of Cards (White House, TN)",01/08/26,22,3,876673,3-4,,Jeff B
+89163,Win a (Chrome) Mox cEDH Tournament,"Little Shop of Cards (White House, TN)",01/08/26,22,3,876675,5-8,,Matt Schneider [pinnacle]
+89163,Win a (Chrome) Mox cEDH Tournament,"Little Shop of Cards (White House, TN)",01/08/26,22,3,876676,5-8,,Duncan Mcclellan
+89163,Win a (Chrome) Mox cEDH Tournament,"Little Shop of Cards (White House, TN)",01/08/26,22,3,876678,5-8,,Steven Fedorov
+89163,Win a (Chrome) Mox cEDH Tournament,"Little Shop of Cards (White House, TN)",01/08/26,22,3,876677,5-8,,Raymond Jin
+89164,August Win a Dual - cEDH UK,"webuyanycard (Maidenhead, UK)",01/08/26,20,3,876679,1,,Tom Christopher
+89164,August Win a Dual - cEDH UK,"webuyanycard (Maidenhead, UK)",01/08/26,20,3,876680,2,,Jay Silvester
+89164,August Win a Dual - cEDH UK,"webuyanycard (Maidenhead, UK)",01/08/26,20,3,876681,3-4,,Harley Baker
+89164,August Win a Dual - cEDH UK,"webuyanycard (Maidenhead, UK)",01/08/26,20,3,876682,3-4,,James Ross
+89164,August Win a Dual - cEDH UK,"webuyanycard (Maidenhead, UK)",01/08/26,20,3,876684,5-8,,Jude Apcher
+89164,August Win a Dual - cEDH UK,"webuyanycard (Maidenhead, UK)",01/08/26,20,3,876685,5-8,,Henry Addis
+89164,August Win a Dual - cEDH UK,"webuyanycard (Maidenhead, UK)",01/08/26,20,3,876683,5-8,,Graeme George
+89164,August Win a Dual - cEDH UK,"webuyanycard (Maidenhead, UK)",01/08/26,20,3,876686,5-8,,Samuel Jones
+89162,Proxy Low Stakes cEDH,"Game Knight (Columbia, TN)",01/08/26,17,3,876663,1,,Danylo I Kravchenko
+89162,Proxy Low Stakes cEDH,"Game Knight (Columbia, TN)",01/08/26,17,3,876664,2,,Terry Lawson
+89162,Proxy Low Stakes cEDH,"Game Knight (Columbia, TN)",01/08/26,17,3,876665,3-4,,Austin Cappelletti
+89162,Proxy Low Stakes cEDH,"Game Knight (Columbia, TN)",01/08/26,17,3,876666,3-4,,Zachary Jacobs
+89162,Proxy Low Stakes cEDH,"Game Knight (Columbia, TN)",01/08/26,17,3,876667,5-8,,Quinton Richardson
+89162,Proxy Low Stakes cEDH,"Game Knight (Columbia, TN)",01/08/26,17,3,876669,5-8,,Curtis Hatfield
+89162,Proxy Low Stakes cEDH,"Game Knight (Columbia, TN)",01/08/26,17,3,876668,5-8,,Nik Mcguiggan
+89162,Proxy Low Stakes cEDH,"Game Knight (Columbia, TN)",01/08/26,17,3,876670,5-8,,Corey Gallauresi
+89161,"Commander Invitational Qualifier - Land, Go Events","PO's Cards (Hartselle, AL)",01/08/26,17,3,876655,1,,William S Hitt
+89161,"Commander Invitational Qualifier - Land, Go Events","PO's Cards (Hartselle, AL)",01/08/26,17,3,876656,2,,Tim Throop
+89161,"Commander Invitational Qualifier - Land, Go Events","PO's Cards (Hartselle, AL)",01/08/26,17,3,876657,3-4,,Jordan
+89161,"Commander Invitational Qualifier - Land, Go Events","PO's Cards (Hartselle, AL)",01/08/26,17,3,876658,3-4,,John
+89161,"Commander Invitational Qualifier - Land, Go Events","PO's Cards (Hartselle, AL)",01/08/26,17,3,876661,5-8,,Destiny Nicole Mann
+89161,"Commander Invitational Qualifier - Land, Go Events","PO's Cards (Hartselle, AL)",01/08/26,17,3,876659,5-8,,Zj Mangum [pinnacle]
+89161,"Commander Invitational Qualifier - Land, Go Events","PO's Cards (Hartselle, AL)",01/08/26,17,3,876660,5-8,,Brandon Tucker [tmsrlame]
+89161,"Commander Invitational Qualifier - Land, Go Events","PO's Cards (Hartselle, AL)",01/08/26,17,3,876662,5-8,,Duncan Mcelveen
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882331,1,,Marc Gómez
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882332,2,,Martin Feinsilber
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882333,3-4,,Ignasi Ibáñez Martí
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882334,3-4,,Lluc Noguera
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882335,5-8,,Toni Garcia Barrera
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882336,5-8,,[ml'a] Edgaar5
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882337,5-8,,Rubenchu
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882345,9-16,,Eric Duran
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882343,9-16,,Eric Marco
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882344,9-16,,Hizer Begum
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882339,9-16,,Álvaro De La Cruz
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882340,9-16,,Tcg Toolbox / ???????????
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882341,9-16,,Ivan Salfati
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882342,9-16,,Esteban ??
+89915,Commander cEDH,Laluna Premia (Barcelona),22/08/26,47,4,882338,9-16,,[ml'a] ? Silvia Cruz Desentre
+89160,Legends of the Stack 2: Qualifier 4,"WZKD Games (Santa Fe, NM)",01/08/26,21,3,876649,1,,Leon Joseph
+89160,Legends of the Stack 2: Qualifier 4,"WZKD Games (Santa Fe, NM)",01/08/26,21,3,876650,2,,Bryton [the Cedh Kitchen]
+89160,Legends of the Stack 2: Qualifier 4,"WZKD Games (Santa Fe, NM)",01/08/26,21,3,876651,3-4,,Averey Marquez [toodeep]
+89160,Legends of the Stack 2: Qualifier 4,"WZKD Games (Santa Fe, NM)",01/08/26,21,3,876652,5-8,,Chris Savage
+89160,Legends of the Stack 2: Qualifier 4,"WZKD Games (Santa Fe, NM)",01/08/26,21,3,876653,5-8,,Richard Stacey
+89160,Legends of the Stack 2: Qualifier 4,"WZKD Games (Santa Fe, NM)",01/08/26,21,3,876654,5-8,,Mathius
+89158,Monthly - 1k,"RipNShip Gaming (Deer Park, NY)",01/08/26,15,3,876629,1,,Gypzi
+89158,Monthly - 1k,"RipNShip Gaming (Deer Park, NY)",01/08/26,15,3,876630,2,,Tyler V
+89158,Monthly - 1k,"RipNShip Gaming (Deer Park, NY)",01/08/26,15,3,876631,3-4,,Raymond Santiago
+89158,Monthly - 1k,"RipNShip Gaming (Deer Park, NY)",01/08/26,15,3,876632,3-4,,Phil
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876633,1,,Maciej Skłodowski
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876634,2,,St3cu
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876635,3-4,,Ashley Tarczyński-borkowicz
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876636,3-4,,[150.] Kacper Parafian
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876639,5-8,,Mateusz Rychliński
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876637,5-8,,[150.] M_b
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876640,5-8,,Szymon ?więcicki
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876638,5-8,,Outside Game Assistance
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876646,9-16,,Jakub Runiewicz
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876647,9-16,,Rafał Kwiecień
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876641,9-16,,Juls
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876644,9-16,,[150.] Void
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876643,9-16,,[150.] E_m
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876642,9-16,,Rafał Kamiński
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876648,9-16,,Krzysztof Brzózka
+89159,cEDH Poznan #8: Breach & Breakfast vol. 2,"The Mooligans (Warsaw, Poland)",01/08/26,43,4,876645,9-16,,Shaman Magnus
+88351,cEDH,"The Arcanum Sanctorum (Tucson, AZ)",17/07/26,20,3,870185,1,,Thepapasquats
+88351,cEDH,"The Arcanum Sanctorum (Tucson, AZ)",17/07/26,20,3,870187,3-4,,Bruth [[slop]]
+88351,cEDH,"The Arcanum Sanctorum (Tucson, AZ)",17/07/26,20,3,870186,3-4,,Zach J Gable
+88383,Weekly cEDH,"Forge and Fire Gaming (Maryland Heights, MO)",16/07/26,21,3,870447,5-8,,Patrick Reuben
+88383,Weekly cEDH,"Forge and Fire Gaming (Maryland Heights, MO)",16/07/26,21,3,870449,5-8,,Phillip Demarest
+88383,Weekly cEDH,"Forge and Fire Gaming (Maryland Heights, MO)",16/07/26,21,3,870450,5-8,,Gavin Lewis
+88383,Weekly cEDH,"Forge and Fire Gaming (Maryland Heights, MO)",16/07/26,21,3,870448,5-8,,[jitm] David Z
+88317,[CoBr3] Liga Moii Julio 3/5,Unknown,16/07/26,12,3,870045,1,,Sebastián Silvestre
+88317,[CoBr3] Liga Moii Julio 3/5,Unknown,16/07/26,12,3,870046,2,,Klaus Butikofer
+88317,[CoBr3] Liga Moii Julio 3/5,Unknown,16/07/26,12,3,870047,3-4,,Daniel Villalobos
+88317,[CoBr3] Liga Moii Julio 3/5,Unknown,16/07/26,12,3,870048,3-4,,Nicolás S?oleti?
+88350,2° Season Lega Casual EDH - 6° tappa,"Mulligans APS (Lecce, Italy)",16/07/26,16,3,870182,2,,Dariomonfe
+88350,2° Season Lega Casual EDH - 6° tappa,"Mulligans APS (Lecce, Italy)",16/07/26,16,3,870183,3-4,,Mattia Schito
+88350,2° Season Lega Casual EDH - 6° tappa,"Mulligans APS (Lecce, Italy)",16/07/26,16,3,870184,3-4,,Davide Nemo
+88314,Warp Wednesdays,Sydney (Australia),15/07/26,16,3,870038,1,,Benjamin Duursma
+88314,Warp Wednesdays,Sydney (Australia),15/07/26,16,3,870039,3-4,,Phillip Khorn
+88315,Weekly PDXcEDH Bronze,"Lucky Labrador (Portland, OR)",16/07/26,16,3,870040,2,,Tim Boyd
+88316,VG+ Cedh Melee LXXI Single Elimination,"Video Games Plus (Oklahoma City, OK)",16/07/26,10,3,870041,1,,Sattar Gorjiyan
+88316,VG+ Cedh Melee LXXI Single Elimination,"Video Games Plus (Oklahoma City, OK)",16/07/26,10,3,870042,2,,Styrofoam
+88316,VG+ Cedh Melee LXXI Single Elimination,"Video Games Plus (Oklahoma City, OK)",16/07/26,10,3,870043,3-4,,Lucas Pryor
+88316,VG+ Cedh Melee LXXI Single Elimination,"Video Games Plus (Oklahoma City, OK)",16/07/26,10,3,870044,3-4,,Sky Robinson
+87348,England Calling: Cracow Vol. 2,"The Mooligans (Warsaw, Poland)",27/06/26,31,4,862900,1,,150.m_b
+87348,England Calling: Cracow Vol. 2,"The Mooligans (Warsaw, Poland)",27/06/26,31,4,862901,2,,Themooligans
+87348,England Calling: Cracow Vol. 2,"The Mooligans (Warsaw, Poland)",27/06/26,31,4,862903,3-4,,Paweł Olewiński
+87348,England Calling: Cracow Vol. 2,"The Mooligans (Warsaw, Poland)",27/06/26,31,4,862902,3-4,,Oskar Szczepanski
+87348,England Calling: Cracow Vol. 2,"The Mooligans (Warsaw, Poland)",27/06/26,31,4,862905,5-8,,Tymoteusz Stacha
+87348,England Calling: Cracow Vol. 2,"The Mooligans (Warsaw, Poland)",27/06/26,31,4,862907,5-8,,Void
+87348,England Calling: Cracow Vol. 2,"The Mooligans (Warsaw, Poland)",27/06/26,31,4,862906,5-8,,Paweł Skotarek
+87348,England Calling: Cracow Vol. 2,"The Mooligans (Warsaw, Poland)",27/06/26,31,4,862904,5-8,,Jacek Karwasiński
+87404,Brain Freeze | cEDH,"La Competència (Barberà del Vallès, Spain)",26/06/26,12,3,863288,2,,[ml'a] Ismael Benito
+87404,Brain Freeze | cEDH,"La Competència (Barberà del Vallès, Spain)",26/06/26,12,3,863289,3,,Commander's Toolbox / ???????????
+87403,gold sliver budget,Unknown,26/06/26,8,3,863287,1,,Boris Pardo
+87304,Commander Casual,Magic Barcelona (Barcelona),26/06/26,18,3,862577,1,,Eduardo Roman Macia
+87304,Commander Casual,Magic Barcelona (Barcelona),26/06/26,18,3,862578,2,,Mauro Lb
+87304,Commander Casual,Magic Barcelona (Barcelona),26/06/26,18,3,862580,3-4,,Luis Azorín
+87304,Commander Casual,Magic Barcelona (Barcelona),26/06/26,18,3,862579,3-4,,Roger Rocho Ribas
+87304,Commander Casual,Magic Barcelona (Barcelona),26/06/26,18,3,862581,5-8,,Joan Dalmau
+87304,Commander Casual,Magic Barcelona (Barcelona),26/06/26,18,3,862582,5-8,,David
+87304,Commander Casual,Magic Barcelona (Barcelona),26/06/26,18,3,862583,5-8,,David García Centelles
+87304,Commander Casual,Magic Barcelona (Barcelona),26/06/26,18,3,862584,5-8,,Edward Angel
