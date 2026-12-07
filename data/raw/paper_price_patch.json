@@ -573,5 +573,110 @@
     "usd": 145.56,
     "eur": 74.8,
     "set": "sth"
+  },
+  "Boomerang": {
+    "usd": 0.14,
+    "eur": 0.12,
+    "set": "6ed"
+  },
+  "Coastal Tower": {
+    "usd": 0.13,
+    "eur": 0.27,
+    "set": "scd"
+  },
+  "Council of Reeds": {
+    "usd": 0.49,
+    "eur": 0.78,
+    "set": "msc"
+  },
+  "Didgeridoo": {
+    "usd": 20.22,
+    "eur": 12.11,
+    "set": "hml"
+  },
+  "Doctor Doom, King of Latveria": {
+    "usd": 2.79,
+    "eur": 1.28,
+    "set": "msc"
+  },
+  "Emeritus of Woe // Emeritus of Woe": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Fa'adiyah Seer": {
+    "usd": 0.13,
+    "eur": 0.06,
+    "set": "plc"
+  },
+  "Gwen Stacy // Gwen Stacy": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Inspired Skypainter // Inspired Skypainter": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Master Decoy": {
+    "usd": 0.04,
+    "eur": 0.06,
+    "set": "8ed"
+  },
+  "Muad'Dib, Prophet Foretold": {
+    "usd": null,
+    "eur": null,
+    "set": "sld"
+  },
+  "Nether Void": {
+    "usd": 674.41,
+    "eur": 369.19,
+    "set": "leg"
+  },
+  "Rites of Initiation": {
+    "usd": 0.16,
+    "eur": 0.27,
+    "set": "plst"
+  },
+  "Skyshroud Elf": {
+    "usd": 0.23,
+    "eur": 0.14,
+    "set": "tmp"
+  },
+  "Sliver Queen": {
+    "usd": 271.99,
+    "eur": 161.14,
+    "set": "sth"
+  },
+  "Stasis": {
+    "usd": 9.75,
+    "eur": 10.3,
+    "set": "5ed"
+  },
+  "Stun": {
+    "usd": 0.19,
+    "eur": 0.12,
+    "set": "inv"
+  },
+  "Toralf, God of Fury // Toralf, God of Fury": {
+    "usd": null,
+    "eur": null,
+    "set": null
+  },
+  "Triumph of the Hordes": {
+    "usd": 9.57,
+    "eur": 12.85,
+    "set": "sld"
+  },
+  "Varchild's War-Riders": {
+    "usd": 5.27,
+    "eur": 4.63,
+    "set": "all"
+  },
+  "Word of Command": {
+    "usd": null,
+    "eur": null,
+    "set": null
   }
 }
